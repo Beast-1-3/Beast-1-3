@@ -75,7 +75,7 @@ I'm a software developer who loves building **reliable, maintainable systems** a
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 - 🌐 **Portfolio:** [portfolio-as-five.vercel.app](https://portfolio-as-five.vercel.app/)
 - 💼 **LinkedIn:** [Akarsh Singh](https://www.linkedin.com/in/akarsh-singh-607207257/)
