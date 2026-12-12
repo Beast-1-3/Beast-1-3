@@ -19,7 +19,7 @@
 
 ---
 
-## 🧑‍💻 About Me
+##  About Me
 
 I'm a software developer who loves building **reliable, maintainable systems** and learning new technologies. I work on projects involving **web development**, **automation**, and **open-source tooling**.
 
